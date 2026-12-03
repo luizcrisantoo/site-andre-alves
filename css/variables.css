@@ -1,0 +1,9 @@
+/* Paleta do Dr. André: marrom e bronze das artes */
+:root {
+  --brand: #6b4a2e; --brand-strong: #583c25; --brand-deep: #432d1c; --gold: #f3e2c7; --accent: #c79a5c; --wine: #24180f; --wine-deep: #18100a;
+  --bg-1: #fcfaf7; --bg-2: #f6f0e8; --bg-3: #ebe0d0; --bg-4: #583c25; --bg-5: #4a331f; --bg-6: #432d1c; --bg-7: #2e2014;
+  --text: #272019; --text-muted: #5d5248; --text-on-dark: #fbf8f6; --text-on-dark-muted: #eadbc6; --line: #eee6da;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
